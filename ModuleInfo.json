@@ -1,7 +1,7 @@
 {
-  "Name": "SMG2 MagicBell Port",
-  "Author": "Super Hackio",
-  "Description": "The star pointer bell from SMG1",
+  "Name": "Penguin Racers in SMG2",
+  "Author": "gaimerI17, Linkmaster2031",
+  "Description": "The Sea Slide Penguin Racers in G2",
   "SupportedGames": [
     "SB4"
   ],
@@ -9,14 +9,14 @@
     {
       "NameObjFactory": [
         {
-          "Name": "MagicBell",
-          "Function": "createExtActor<MagicBell>",
-          "Include": "MagicBell.h"
+          "Name": "PenguinRacer",
+          "Function": "createExtActor<PenguinRacer>",
+          "Include": "PenguinRacer.h"
         },
         {
-          "Name": "OceanFloaterChurchBell",
-          "Function": "createExtActor<MagicBell>",
-          "Include": "MagicBell.h"
+          "Name": "PenguinRacerLeader",
+          "Function": "createExtActor<PenguinRacerLeader>",
+          "Include": "PenguinRacerLeader.h"
         }
       ]
     }
